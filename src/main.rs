@@ -19,15 +19,15 @@ struct Player {
 
 fn main() {
     let mut map = Cells{
-        cell_1 : String::from(""),
-        cell_2 : String::from(""),
-        cell_3 : String::from(""),
-        cell_4 : String::from(""),
-        cell_5 : String::from(""),
-        cell_6 : String::from(""),
-        cell_7 : String::from(""),
-        cell_8 : String::from(""),
-        cell_9 : String::from(""),
+        cell_1 : String::from(" "),
+        cell_2 : String::from(" "),
+        cell_3 : String::from(" "),
+        cell_4 : String::from(" "),
+        cell_5 : String::from(" "),
+        cell_6 : String::from(" "),
+        cell_7 : String::from(" "),
+        cell_8 : String::from(" "),
+        cell_9 : String::from(" "),
     };
     let mut player = Player{
         sing: String::new(),
@@ -107,13 +107,13 @@ fn main() {
 }
 
 fn step (map: &mut Cells, player: &mut Player, rng: &mut rand::rngs::ThreadRng,enemy: &mut Player ) {
-    println!("______________");
-    println!("|{} | {} | {}|", map.cell_1, map.cell_2, map.cell_3);
-    println!("|---+----+---|",);
-    println!("|{} | {} | {}|",map.cell_4, map.cell_5,map.cell_6);
-    println!("|---+----+---|");
-    println!("|{} | {} | {}|",map.cell_7, map.cell_8, map.cell_9);
-    println!("______________");
+    println!("_____________");
+    println!("|{:^3}|{:^3}|{:^3}|", map.cell_1, map.cell_2, map.cell_3);
+    println!("|---+---+---|");
+    println!("|{:^3}|{:^3}|{:^3}|", map.cell_4, map.cell_5, map.cell_6);
+    println!("|---+---+---|");
+    println!("|{:^3}|{:^3}|{:^3}|", map.cell_7, map.cell_8, map.cell_9);
+    println!("‾‾‾‾‾‾‾‾‾‾‾‾‾");
     println!("");
     println!("___________________________");
     println!("выбери куда будешь ходить");
